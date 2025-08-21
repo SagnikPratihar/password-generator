@@ -19,12 +19,7 @@ A simple, fast, and responsive password generator built with React, Vite, and Ta
 
 ---
 
-## 📸 Preview
-*(Add your screenshot or demo GIF here)*  
-Example:  
-![App Screenshot](screenshot.png)
 
----
 ## 🛠️ Tech Stack
 
 - [React 19](https://react.dev/)  
@@ -89,3 +84,4 @@ Contributions are always welcome!
 
 
 ⭐ If you found this useful, don’t forget to **star the repo** to support the project!
+
